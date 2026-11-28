@@ -1,38 +1,54 @@
-# tuntas
+# ✅ Tuntas — Simple Task Manager
 
-This template should help get you started developing with Vue 3 in Vite.
+**Tuntas** adalah aplikasi manajemen tugas harian yang sederhana, cepat, dan bersih. Proyek ini dibuat sebagai sarana belajar dan eksplorasi integrasi *frontend* reaktif dengan *backend-as-a-service* (BaaS) modern.
 
-## Recommended IDE Setup
+## 🚀 Teknologi yang Digunakan
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+* **[Vue.js 3](https://vuejs.org)** — *Framework* JavaScript progresif (menggunakan Composition API) untuk membangun antarmuka pengguna yang interaktif.
+* **[Tailwind CSS](https://tailwindcss.com)** — *Framework* CSS *utility-first* untuk *styling* yang cepat dan responsif.
+* **[Supabase](https://supabase.com)** — Alternatif Firebase *open-source* yang menyediakan database PostgreSQL, API otomatis, dan sistem autentikasi.
+* **[Vite](https://vitejs.dev)** — *Build tool* modern yang ringan dan super cepat untuk pengembangan web.
 
-## Recommended Browser Setup
+## ✨ Fitur Utama
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+* **Autentikasi Pengguna:** Sistem daftar (Register) dan masuk (Login) aman menggunakan email dan kata sandi.
+* **Manajemen Tugas (CRUD):** Tambah tugas baru, lihat daftar tugas, tandai tugas selesai, dan hapus tugas.
+* **Keamanan Data (RLS):** Setiap pengguna hanya dapat melihat dan mengelola daftar tugas milik mereka sendiri berkat fitur *Row Level Security* dari Supabase.
+* **Antarmuka Minimalis:** Desain bersih dan responsif yang nyaman digunakan di perangkat desktop maupun ponsel.
 
-## Customize configuration
+## 🛠️ Cara Menjalankan di Lokal
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer Anda:
 
-## Project Setup
+1. **Clone repositori ini:**
+   ```bash
+   git clone https://github.com/NovebrianSP/tuntas.git
+   cd tuntas
+   ```
 
-```sh
-npm install
-```
+2. **Instal semua dependensi:**
+   ```bash
+   npm install
+   ```
 
-### Compile and Hot-Reload for Development
+3. **Konfigurasi Environment Variables:**
+   Buat file `.env` di direktori utama proyek, lalu tambahkan kredensial proyek Supabase Anda:
+   ```env
+   VITE_SUPABASE_URL=project_url_supabase_anda
+   VITE_SUPABASE_ANON_KEY=anon_public_key_supabase_anda
+   ```
 
-```sh
-npm run dev
-```
+4. **Jalankan server pengembangan:**
+   ```bash
+   npm run dev
+   ```
 
-### Compile and Minify for Production
+5. Buka browser dan akses `http://localhost:5173`.
 
-```sh
-npm run build
-```
+## 📚 Tujuan Pembelajaran
+
+Proyek ini mencakup konsep-konsep dasar pengembangan aplikasi web modern:
+* Pengelolaan *state* reaktif di Vue 3 (`ref`, `onMounted`).
+* Komunikasi asinkron dengan REST API menggunakan `async/await`.
+* Perancangan skema tabel dan kebijakan keamanan (*Row Level Security*) di PostgreSQL.
+* Penerapan *utility classes* Tailwind CSS untuk tata letak modern.

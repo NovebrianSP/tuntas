@@ -1,1 +1,41 @@
 @import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+  --color-console-bg: #0F172A;
+  --color-console-panel: #1E293B;
+  --color-console-border: #94A3B8;
+  
+  --color-arcade-orange: #FF5B42;
+  --color-arcade-yellow: #FACC15;
+  --color-arcade-green: #4ADE80;
+  --color-arcade-red: #F43F5E;
+  --color-arcade-blue: #1645f5;
+
+  --color-crt-casing: #D6D3C9;
+  --color-crt-bezel: #A8A29E;
+
+  --font-sans: "Space Mono", monospace;
+  --font-pixel: "Silkscreen", cursive;
+}
+
+@keyframes crt-scroll {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 0 8px;
+    }
+}
+
+/* Efek garis horizontal monitor tabung (CRT) */
+.crt-scanlines {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.25) 50%
+  );
+  background-size: 100% 8px;
+  animation: crt-scroll 0.6s linear infinite;
+}

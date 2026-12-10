@@ -1,0 +1,14 @@
+<svg xmlns="http://w3.org" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Bingkai Luar Pixel -->
+  <path fill="#1e293b" d="M3 1h10v1h1v1h1v10h-1v1h-1v1H3v-1H2v-1H1V3h1V2h1V1z"/>
+  <!-- Latar Dalam Gelap -->
+  <path fill="#0f172a" d="M3 2h10v1h1v10h-1v1H3v-1H2V3h1V2z"/>
+  
+  <!-- Huruf T Putih Bergaya Serif Pixel -->
+  <path fill="#ffffff" d="M3 4h6v2H8V5H7v6h1v1H4v-1h1V5H4v1H3V4z"/>
+  
+  <!-- Centang Hijau Neon 8-Bit -->
+  <path fill="#22c55e" d="M12 5h1v1h1v1h-1v1h-1v1h-1v1h-1v1H9v-1H8V9H7V8h1V7h1v1h1V7h1V6h1V5z"/>
+  <!-- Aksen Kilau Hijau Terang -->
+  <path fill="#86efac" d="M12 6h1v1h-1V6zm-1 1h1v1h-1V7zm-1 1h1v1h-1V8z"/>
+</svg>
